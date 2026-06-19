@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-cormorant), Georgia, serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-geist-sans), 'Geist Fallback';
+  --font-mono: var(--font-geist-mono), 'Geist Mono Fallback';
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  /* Elegant monochrome keepsake palette */
+  --background: oklch(0.965 0.002 90);   /* warm paper white */
+  --foreground: oklch(0.16 0 0);         /* near-black ink */
+  --card: oklch(0.99 0.002 90);
+  --card-foreground: oklch(0.16 0 0);
+  --popover: oklch(0.99 0.002 90);
+  --popover-foreground: oklch(0.16 0 0);
+  --primary: oklch(0.16 0 0);            /* ink */
+  --primary-foreground: oklch(0.98 0.002 90);
+  --secondary: oklch(0.93 0.002 90);
+  --secondary-foreground: oklch(0.16 0 0);
+  --muted: oklch(0.93 0.002 90);
+  --muted-foreground: oklch(0.5 0 0);    /* mid gray */
+  --accent: oklch(0.9 0.002 90);
+  --accent-foreground: oklch(0.16 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.86 0.003 90);
+  --input: oklch(0.86 0.003 90);
+  --ring: oklch(0.55 0 0);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
